@@ -43,7 +43,7 @@ const user = {
 };
 
 user.getInfo = function () {
-  return `${this.name} is ${this.age} years old and live in ${this.city}.`;
+  return `${this.name} is ${this.age} years old and lives in ${this.city}.`;
 };
 
 console.log(user.getInfo());
